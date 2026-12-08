@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ashtona411.github.io/wheres-the-run/sitemap.xml
